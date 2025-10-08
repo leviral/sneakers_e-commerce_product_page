@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+    <title>Frontend Mentor | E-commerce product page</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="overlay" hidden></div>
+      <div class="nav__cart-container">
+        <div>
+          <p>Cart</p>
+        </div>
+        <div class="checkout-product-space">
+          <p class="empty-cart-placeholder">Your cart is empty.</p>
+          <button class="checkout_btn-style" id="checkout_btn">Checkout</button>
+        </div>
+      </div>
+      <div class="nav__left">
+        <button class="hamburger" type="button"></button>
+        <div class="logo-container"></div>
+        <div class="nav__list-container" inert="">
+          <button class="close-menu">
+            <svg viewBox="0 0 14 15" xmlns="http://www.w3.org/2000/svg">
+              <path
+                  d="m11.596.782 2.122 2.122L9.12 7.499l4.597 4.597-2.122 2.122L7 9.62l-4.595 4.597-2.122-2.122L4.878 7.5.282 2.904 2.404.782l4.595 4.596L11.596.782Z"
+                  fill="#69707D" fill-rule="evenodd"/>
+            </svg>
+          </button>
+          <ul class="nav__link-list">
+            <li><a href="#" class="nav__links">Collections</a></li>
+            <li><a href="#" class="nav__links">Men</a></li>
+            <li><a href="#" class="nav__links">Women</a></li>
+            <li><a href="#" class="nav__links">About</a></li>
+            <li><a href="#" class="nav__links">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="nav__right">
+        <div class="cart-icon-wrapper">
+          <div class="nav__cart-counter"><p></p></div>
+          <button class="nav__cart" type="button">
+            <svg viewBox="0 0 22 20" xmlns="http://www.w3.org/2000/svg">
+              <path
+                  d="M20.925 3.641H3.863L3.61.816A.896.896 0 0 0 2.717 0H.897a.896.896 0 1 0 0 1.792h1l1.031 11.483c.073.828.52 1.726 1.291 2.336C2.83 17.385 4.099 20 6.359 20c1.875 0 3.197-1.87 2.554-3.642h4.905c-.642 1.77.677 3.642 2.555 3.642a2.72 2.72 0 0 0 2.717-2.717 2.72 2.72 0 0 0-2.717-2.717H6.365c-.681 0-1.274-.41-1.53-1.009l14.321-.842a.896.896 0 0 0 .817-.677l1.821-7.283a.897.897 0 0 0-.87-1.114ZM6.358 18.208a.926.926 0 0 1 0-1.85.926.926 0 0 1 0 1.85Zm10.015 0a.926.926 0 0 1 0-1.85.926.926 0 0 1 0 1.85Zm2.021-7.243-13.8.81-.57-6.341h15.753l-1.383 5.53Z"
+                  fill="#69707D" fill-rule="nonzero"/>
+            </svg>
+          </button>
+        </div>
+        <button class="nav__profile" type="button"></button>
+      </div>
+    </nav>
+    <main data-prod="shoe-example">
+      <section class="prod-image-section">
+        <div class="image-full" data-index="0">
+          <button class="arrow" type="button" data-direction="previous">
+            <svg width="12" height="18" viewBox="0 0 12 18" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11 1 3 9l8 8" stroke="#1D2026" stroke-width="3" fill="none" fill-rule="evenodd"/>
+            </svg>
+          </button>
+          <button class="arrow" type="button" data-direction="next">
+            <svg width="13" height="18" viewBox="0 0 13 18" xmlns="http://www.w3.org/2000/svg">
+              <path d="m2 1 8 8-8 8" stroke="#1D2026" stroke-width="3" fill="none" fill-rule="evenodd"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="image-thumbnail">
+        </div>
+
+      </section>
+      <section class="prod-desc-section">
+        <h5 class="prod__brand">Sneaker Company</h5>
+
+        <h2 class="prod__title">Fall Limited Edition Sneakers</h2>
+
+        <p class="prod__desc">These low-profile sneakers are your perfect casual wear companion. Featuring a
+          durable rubber outer sole, they’ll withstand everything the weather can offer.</p>
+
+        <div class="prod__price-container">
+          <div>
+            <h2 class="prod__price">$125.00</h2>
+            <div class="prod__discount">
+              <h3>50%</h3>
+            </div>
+          </div>
+          <h4 class="prod__orig-price"><s>$250.00</s></h4>
+        </div>
+
+        <div class="prod__checkout-container">
+          <div class="prod__amount-container">
+            <button class="prod__amount-change" type="button" data-direction="minus">
+              <svg width="12" height="4" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <defs>
+                  <path
+                      d="M11.357 3.332A.641.641 0 0 0 12 2.69V.643A.641.641 0 0 0 11.357 0H.643A.641.641 0 0 0 0 .643v2.046c0 .357.287.643.643.643h10.714Z"
+                      id="a"/>
+                </defs>
+                <use fill="#FF7E1B" fill-rule="nonzero" xlink:href="#a"/>
+              </svg>
+            </button>
+            <h4>0</h4>
+            <button class="prod__amount-change" type="button" data-direction="plus">
+              <svg width="12" height="12" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <defs>
+                  <path
+                      d="M12 7.023V4.977a.641.641 0 0 0-.643-.643h-3.69V.643A.641.641 0 0 0 7.022 0H4.977a.641.641 0 0 0-.643.643v3.69H.643A.641.641 0 0 0 0 4.978v2.046c0 .356.287.643.643.643h3.69v3.691c0 .356.288.643.644.643h2.046a.641.641 0 0 0 .643-.643v-3.69h3.691A.641.641 0 0 0 12 7.022Z"
+                      id="b"/>
+                </defs>
+                <use fill="#FF7E1B" fill-rule="nonzero" xlink:href="#b"/>
+              </svg>
+            </button>
+          </div>
+          <button type="submit" class="checkout_btn-style add-to-cart">
+            <svg width="22" height="20" viewBox="0 0 22 20" xmlns="http://www.w3.org/2000/svg">
+              <path
+                  d="M20.925 3.641H3.863L3.61.816A.896.896 0 0 0 2.717 0H.897a.896.896 0 1 0 0 1.792h1l1.031 11.483c.073.828.52 1.726 1.291 2.336C2.83 17.385 4.099 20 6.359 20c1.875 0 3.197-1.87 2.554-3.642h4.905c-.642 1.77.677 3.642 2.555 3.642a2.72 2.72 0 0 0 2.717-2.717 2.72 2.72 0 0 0-2.717-2.717H6.365c-.681 0-1.274-.41-1.53-1.009l14.321-.842a.896.896 0 0 0 .817-.677l1.821-7.283a.897.897 0 0 0-.87-1.114ZM6.358 18.208a.926.926 0 0 1 0-1.85.926.926 0 0 1 0 1.85Zm10.015 0a.926.926 0 0 1 0-1.85.926.926 0 0 1 0 1.85Zm2.021-7.243-13.8.81-.57-6.341h15.753l-1.383 5.53Z"
+                  fill="#69707D" fill-rule="nonzero"/>
+            </svg>
+            Add to cart
+          </button>
+        </div>
+      </section>
+    </main>
+    <footer id="footer">
+      <div class="attribution">
+        <div>Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+        </div>
+        <div>
+          Coded by <a class="author" href="https://github.com/leviral">leviral</a>.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
