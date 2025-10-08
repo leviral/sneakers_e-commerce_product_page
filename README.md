@@ -36,8 +36,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Frontend Mentor]()*
-- Live Site URL: [Netlify]()*
+- Solution URL: [Frontend Mentor](https://www.frontendmentor.io/solutions/sneakers-e-commerce-product-page-AcFtU31z6Q)
+- Live Site URL: [Netlify](https://68e6556b719c3107894f8e82--effulgent-cobbler-6ec397.netlify.app/)
 
 ## My process
 
